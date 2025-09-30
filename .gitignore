@@ -1,0 +1,12 @@
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.alembic_cache/
+.env
+.env.*
+*.sqlite
+dist/
+build/
+# docker
+*.log
